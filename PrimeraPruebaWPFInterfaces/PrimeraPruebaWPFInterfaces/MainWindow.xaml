@@ -1,0 +1,37 @@
+﻿<Window x:Class="PrimeraPruebaWPFInterfaces.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:PrimeraPruebaWPFInterfaces"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="450" Width="800">
+    <Grid>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="110*"/>
+            <ColumnDefinition Width="171*"/>
+            <ColumnDefinition Width="119*"/>
+        </Grid.ColumnDefinitions>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="27*"/>
+            <RowDefinition Height="166*"/>
+            <RowDefinition Height="241*"/>
+        </Grid.RowDefinitions>
+        <TextBlock x:Name="txtBlockResult" HorizontalAlignment="Left" TextWrapping="Wrap" VerticalAlignment="Top" Width="140" Height="38" TextAlignment="Center" Margin="18,37,0,0" Grid.Row="2" Grid.Column="1">
+            <TextBlock.Background>
+                <SolidColorBrush Color="#FFC05A5A" Opacity="0.5"/>
+            </TextBlock.Background>
+        </TextBlock>
+        <Label x:Name="labelValorActual" Content="Valor acual" HorizontalAlignment="Left" Margin="54,10,0,0" VerticalAlignment="Top" Height="26" Width="68" Grid.Row="2" Grid.Column="1"/>
+        <Button x:Name="btnSumar1" Content="Sumar 1" HorizontalAlignment="Left" VerticalAlignment="Top" Click="btnSumar1_Click" Width="140" Height="20" Margin="18,86,0,0" Grid.Row="2" Grid.Column="1"/>
+        <Button x:Name="btnReiniciar" Content="Reiniciar" HorizontalAlignment="Left" VerticalAlignment="Top" Width="140" Click="btnReiniciar_Click" Margin="18,215,0,0" Height="20" Grid.Row="2" Grid.Column="1"/>
+        <Button x:Name="btnSumar" Content="Sumar" HorizontalAlignment="Left" VerticalAlignment="Top" Width="140" Click="btnSumar_Click" Margin="18,131,0,0" Height="20" Grid.Row="2" Grid.Column="1"/>
+        <TextBox x:Name="txtNumASumar" HorizontalAlignment="Left" Margin="55,175,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Width="66" Height="18" Grid.Row="2" Grid.Column="1"/>
+        <Grid Grid.Column="1" Grid.Row="2">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="100*"/>
+                <ColumnDefinition Width="71*"/>
+            </Grid.ColumnDefinitions>
+        </Grid>
+    </Grid>
+</Window>
