@@ -8,30 +8,33 @@
         Title="MainWindow" Height="450" Width="800">
     <Grid>
         <Grid.ColumnDefinitions>
-            <ColumnDefinition Width="110*"/>
-            <ColumnDefinition Width="171*"/>
-            <ColumnDefinition Width="119*"/>
+            <ColumnDefinition Width="1*"/>
+            <ColumnDefinition Width="2*"/>
+            <ColumnDefinition Width="1*"/>
         </Grid.ColumnDefinitions>
         <Grid.RowDefinitions>
-            <RowDefinition Height="27*"/>
-            <RowDefinition Height="166*"/>
-            <RowDefinition Height="241*"/>
+            <RowDefinition Height="1*"/>
+            <RowDefinition Height="3*"/>
+            <RowDefinition Height="6*"/>
         </Grid.RowDefinitions>
-        <TextBlock x:Name="txtBlockResult" HorizontalAlignment="Left" TextWrapping="Wrap" VerticalAlignment="Top" Width="140" Height="38" TextAlignment="Center" Margin="18,37,0,0" Grid.Row="2" Grid.Column="1">
-            <TextBlock.Background>
-                <SolidColorBrush Color="#FFC05A5A" Opacity="0.5"/>
-            </TextBlock.Background>
-        </TextBlock>
-        <Label x:Name="labelValorActual" Content="Valor acual" HorizontalAlignment="Left" Margin="54,10,0,0" VerticalAlignment="Top" Height="26" Width="68" Grid.Row="2" Grid.Column="1"/>
-        <Button x:Name="btnSumar1" Content="Sumar 1" HorizontalAlignment="Left" VerticalAlignment="Top" Click="btnSumar1_Click" Width="140" Height="20" Margin="18,86,0,0" Grid.Row="2" Grid.Column="1"/>
-        <Button x:Name="btnReiniciar" Content="Reiniciar" HorizontalAlignment="Left" VerticalAlignment="Top" Width="140" Click="btnReiniciar_Click" Margin="18,215,0,0" Height="20" Grid.Row="2" Grid.Column="1"/>
-        <Button x:Name="btnSumar" Content="Sumar" HorizontalAlignment="Left" VerticalAlignment="Top" Width="140" Click="btnSumar_Click" Margin="18,131,0,0" Height="20" Grid.Row="2" Grid.Column="1"/>
-        <TextBox x:Name="txtNumASumar" HorizontalAlignment="Left" Margin="55,175,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Width="66" Height="18" Grid.Row="2" Grid.Column="1"/>
+        <!-- El atributo Target vincula el control Label a otro control, normalmente un TextBox -->
         <Grid Grid.Column="1" Grid.Row="2">
             <Grid.ColumnDefinitions>
-                <ColumnDefinition Width="100*"/>
-                <ColumnDefinition Width="71*"/>
+                <ColumnDefinition Width="2*"/>
+                <ColumnDefinition Width="1*"/>
             </Grid.ColumnDefinitions>
+            <StackPanel Grid.Column="0" VerticalAlignment="Center" >
+                <Label x:Name="labelValorActual" Target="{Binding ElementName=txtBlockResult}" Content="Valor acual" Height="26" Width="68" Margin="0,0,0,0" HorizontalAlignment="Center"/>
+                <TextBlock x:Name="txtBlockResult" TextWrapping="Wrap" Width="140" Height="38" TextAlignment="Center" Margin="0,10,0,0" HorizontalAlignment="Center">
+                    <TextBlock.Background>
+                        <SolidColorBrush Color="#FFC05A5A" Opacity="0.5"/>
+                    </TextBlock.Background>
+                </TextBlock>
+                <Button x:Name="btnSumar1" Content="Sumar 1" Click="btnSumar1_Click" Width="140" Height="20" Margin="0,10,0,0" HorizontalAlignment="Center"/>
+                <Button x:Name="btnReiniciar" Content="Reiniciar" Width="140" Height="20" Click="btnReiniciar_Click" Margin="0,10,0,0" HorizontalAlignment="Center"/>
+                <Button x:Name="btnSumar" Content="Sumar" Width="140" Height="20" Click="btnSumar_Click" Margin="0,10,0,0" HorizontalAlignment="Center"/>
+                <TextBox x:Name="txtNumASumar" TextWrapping="Wrap" Width="66" Height="18" Margin="0,10,0,0" HorizontalAlignment="Center"/>
+            </StackPanel>
         </Grid>
     </Grid>
 </Window>
