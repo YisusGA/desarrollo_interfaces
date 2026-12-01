@@ -1,0 +1,12 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="ProyectoBasico2.MainPage">
+    <VerticalStackLayout Padding="20" BackgroundColor="#222222">
+        <Entry x:Name="Entry1" Placeholder="Número 1" BackgroundColor="#444444" TextColor="#CCCCCC"/>
+        <Entry x:Name="Entry2" Placeholder="Número 2" BackgroundColor="#444444" TextColor="#CCCCCC" Margin="0,10,0,10"/>
+        <Button Text="Sumar" Clicked="OnSumarClicked" BackgroundColor="#29d699" TextColor="#111111"/>
+        <Label x:Name="ResultadoText" Text="Resultado" FontSize="18" HorizontalTextAlignment="Center" TextColor="#CCCCCC" Margin="0,10,0,0"/>
+        <Label x:Name="ResultadoLabel" FontSize="18" HorizontalTextAlignment="Center" TextColor="#29d699"/>
+    </VerticalStackLayout>
+</ContentPage>
