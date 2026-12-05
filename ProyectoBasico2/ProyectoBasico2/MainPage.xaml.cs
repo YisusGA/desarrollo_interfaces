@@ -1,4 +1,6 @@
-﻿namespace ProyectoBasico2
+﻿using ProyectoBasico2.ViewModel;
+
+namespace ProyectoBasico2
 {
     public partial class MainPage : ContentPage
     {
@@ -7,6 +9,7 @@
         public MainPage()
         {
             InitializeComponent();
+            BindingContext = new CalculadoraViewModel();
         }
 
         private void OnSumarClicked(object sender, EventArgs e) { 
