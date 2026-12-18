@@ -1,0 +1,17 @@
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="GestorTareas.Pages.DetalleTareaPage"
+             Title="Detalle de la tarea">
+    <VerticalStackLayout Padding="20" Spacing="16">
+        <Entry Placeholder="Título"
+               Text="{Binding Titulo, Mode=TwoWay}" />
+        <Editor Placeholder="Descripción"
+                Text="{Binding Descripcion, Mode=TwoWay}"
+                AutoSize="TextChanges" />
+        <Button Text="Guardar cambios"
+                Clicked="OnGuardarCambiosClicked" />
+        <Button Text="Eliminar tarea" TextColor="Red"
+                Clicked="OnEliminarClicked" />
+        <Button Text="Volver" Clicked="OnVolverClicked" />
+    </VerticalStackLayout>
+</ContentPage>

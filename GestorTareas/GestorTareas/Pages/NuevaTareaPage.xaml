@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<!-- NuevaTareaPage.xaml -->
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="GestorTareas.Pages.NuevaTareaPage"
+             Title="">
+    <VerticalStackLayout Padding="20" Spacing="12">
+        <Entry x:Name="TituloEntry"
+               Placeholder="Título de la tarea" />
+        <Editor x:Name="DescripcionEditor"
+                Placeholder="Descripción (opcional)"
+                AutoSize="TextChanges" />
+        <Button Text="Guardar" Clicked="OnGuardarClicked"/>
+        <Button Text="Cancelar" Clicked="OnCancelarClicked"/>
+    </VerticalStackLayout>
+</ContentPage>
